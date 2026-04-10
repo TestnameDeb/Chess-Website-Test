@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Chess Club Scheduler</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f4f4;
+    }
+
+    header {
+      background: #222;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+
+    nav {
+      background: #444;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .container {
+      padding: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 15px;
+      margin-bottom: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      margin-top: 0;
+    }
+
+    button {
+      padding: 10px 15px;
+      border: none;
+      background: #0078d4;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #005fa3;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>♟️ Chess Club Weekly Scheduler</h1>
+</header>
+
+<nav>
+  <a href="#games">Weekly Games</a>
+  <a href="#availability">Availability</a>
+  <a href="#training">Training Schedule</a>
+</nav>
+
+<div class="container">
+
+  <!-- WEEKLY GAMES -->
+  <div class="card" id="games">
+  <h2>This Week’s Games</h2>
+
+  <p>View the full and always up-to-date schedule:</p>
+
+  <button onclick="window.open('https://huskyims.sharepoint.com/:x:/s/huskychess/Edhk54nxQ8JHoiVcGz8Sl6QB0TGKHjNhNBpq1JnmuLIbQg?e=woCCsc', '_blank')">
+    Open Full Schedule
+  </button>
+</div>
+
+  <!-- AVAILABILITY -->
+  <div class="card" id="availability">
+    <h2>Player Availability</h2>
+
+    <p>Click below to submit or update your availability:</p>
+
+    <button onclick="window.open('https://huskyims.sharepoint.com/sites/huskychess/Lists/Availability/AllItems.aspx', '_blank')">
+      Submit Availability
+    </button>
+  </div>
+
+  <!-- TRAINING -->
+  <div class="card" id="training">
+    <h2>Training Games Schedule</h2>
+
+    <p>View scheduled training sessions:</p>
+
+    <button onclick="window.open('https://huskyims.sharepoint.com/:x:/r/sites/huskychess/_layouts/15/Doc.aspx?sourcedoc=%7B06F8CA47-DE47-4A84-96B9-D4D83884B947%7D&file=Chess%20Training%20Schedule.xlsx&action=default&mobileredirect=true', '_blank')">
+      View Training Schedule
+    </button>
+  </div>
+
+</div>
+
+</body>
+</html>
